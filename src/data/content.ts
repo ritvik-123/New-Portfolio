@@ -26,10 +26,11 @@ export const profile = {
   greeting: ["Wassup gng!!!", "Ritvik here!"],
   title: "AI Engineer, MS Computer Science @ Fresno State",
   tagline:
-    "I build end to end ML systems, from real time computer vision to NLP classification pipelines, using Python, PyTorch, and TensorFlow, deployed to production on GCP with FastAPI and Docker. Currently open to SDE, AI, and ML roles.",
+    "AI and Computer Vision Engineer at the Fresno State Transportation Institute (FSTI), building real-time video intelligence, AI-powered perception systems, and end-to-end ML pipelines. Experienced in computer vision, deep learning, and NLP using Python, PyTorch, TensorFlow, and scikit-learn, with production deployment on GCP using FastAPI and Docker.",
   bio: [
-    "I'm a Master's student in Computer Science at California State University, Fresno (GPA 3.87/4.00), where I also work as a Teaching Associate leading lab sessions in Computer Architecture, Data Structures, and C++. Before that, I completed a B.Tech in Mechatronics Engineering at Manipal University, Jaipur (GPA 3.52/4.00, Dean's List x7).",
-    "My work sits at the intersection of computer vision, NLP, and deployment engineering. I apply pose estimation and deep learning to real time video analysis, and build classification pipelines that go all the way from a research notebook to a live, self improving cloud service.",
+    "I'm a Computer Vision Engineer at the Fresno State Transportation Institute (FSTI), working on real-time video intelligence and AI-powered perception systems to improve public transportation safety and passenger monitoring.",
+    "I hold a Master's degree in Computer Science from California State University, Fresno (GPA 3.87/4.00), where I also worked as a Teaching Associate, leading lab sessions in Computer Architecture, Data Structures, and C++. Prior to that, I earned a B.Tech in Mechatronics Engineering from Manipal University, Jaipur (GPA 3.52/4.00, Dean's List ×7).",
+    "My work sits at the intersection of computer vision, deep learning, NLP, and deployment engineering. I'm particularly interested in real-time video understanding, human activity recognition, multimodal AI, and building end-to-end machine learning systems that bridge the gap between research and real-world deployment."
   ],
   location: "Fresno, CA",
   resumeUrl: withBasePath("/resume.pdf"),
