@@ -24,7 +24,7 @@ export const images = {
 export const profile = {
   name: "Ritvik Mahapatra",
   greeting: ["Wassup gng!!!", "Ritvik here!"],
-  title: "AI Engineer, MS Computer Science @ Fresno State",
+  title: "Computer Vision Engineer @ FSTI | MS Computer Science @ Fresno State",
   tagline:
     "AI and Computer Vision Engineer at the Fresno State Transportation Institute (FSTI), building real-time video intelligence, AI-powered perception systems, and end-to-end ML pipelines. Experienced in computer vision, deep learning, and NLP using Python, PyTorch, TensorFlow, and scikit-learn, with production deployment on GCP using FastAPI and Docker.",
   bio: [
